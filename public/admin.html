@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | Blogify</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <a href="index.html" class="logo">
+            <i class="fas fa-feather-pointed"></i>
+            Blogify<span>.</span>
+        </a>
+
+        <p class="sidebar-label">MAIN MENU</p>
+
+        <nav>
+            <a href="admin.html" class="nav-link active">
+                <i class="fas fa-chart-pie"></i>
+                Dashboard
+            </a>
+
+            <a href="#blogsSection" class="nav-link">
+                <i class="fas fa-newspaper"></i>
+                All Blogs
+            </a>
+
+            <a href="manage-categories.html">
+                <i class="fas fa-folder"></i>
+                <span>Manage Categories</span>
+            </a>
+
+            <a href="manage-blogs.html" class="nav-link">
+                <i class="fas fa-file-alt"></i>
+                <span>Manage Blogs</span>
+            </a>
+
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-globe"></i>
+                Visit Website
+            </a>
+        </nav>
+
+        <button id="logoutBtn" class="logout-btn">
+            <i class="fas fa-right-from-bracket"></i>
+            Logout
+        </button>
+    </aside>
+
+    <main class="dashboard">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>Dashboard Overview</h1>
+                <p>Welcome to your Blogify administration panel.</p>
+            </div>
+
+            <div class="admin-profile">
+                <div class="profile-icon">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+
+                <div>
+                    <strong id="adminName">Administrator</strong>
+                    <span>Admin</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">
+                    <i class="fas fa-newspaper"></i>
+                </div>
+
+                <div>
+                    <p>Total Blogs</p>
+                    <h2 id="totalBlogs">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+
+                <div>
+                    <p>Published Blogs</p>
+                    <h2 id="publishedBlogs">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">
+                    <i class="fas fa-file-pen"></i>
+                </div>
+
+                <div>
+                    <p>Draft Blogs</p>
+                    <h2 id="draftBlogs">0</h2>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon blue">
+                    <i class="fas fa-users"></i>
+                </div>
+
+                <div>
+                    <p>Total Users</p>
+                    <h2 id="totalUsers">0</h2>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="blogs-section" id="blogsSection">
+
+            <div class="section-header">
+                <div>
+                    <h2>Recent Blog Posts</h2>
+                    <p>Manage and monitor your blog content.</p>
+                </div>
+
+                <button class="refresh-btn" id="refreshBtn">
+                    <i class="fas fa-rotate"></i>
+                    Refresh
+                </button>
+            </div>
+
+            
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Image</th>
+                            <th>Blog Title</th>
+                            <th>Author</th>
+                            <th>Category</th>
+                            <th>Status</th>
+                            <th>Views</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="blogsTableBody">
+                        <tr>
+                            <td colspan="6" class="loading-cell">
+                                Loading blogs...
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="dashboardMessage" class="dashboard-message"></p>
+
+        </section>
+
+    </main>
+
+    <script src="js/admin.js"></script>
+
+</body>
+</html>

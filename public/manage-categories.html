@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Categories | Blogify</title>
+
+    <link rel="stylesheet" href="css/manage-categories.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="category-header">
+        <a href="index.html" class="logo">
+            <i class="fas fa-feather-alt"></i>
+            Blogify
+        </a>
+
+        <a href="admin.html" class="back-dashboard">
+            <i class="fas fa-arrow-left"></i>
+            Back to Dashboard
+        </a>
+    </header>
+
+    <main class="category-container">
+
+        <section class="page-heading">
+            <div>
+                <span class="eyebrow">ADMINISTRATION</span>
+                <h1>Manage Categories</h1>
+                <p>Create, edit and organize your blog categories.</p>
+            </div>
+
+            <button id="newCategoryBtn" class="primary-btn">
+                <i class="fas fa-plus"></i>
+                Add Category
+            </button>
+        </section>
+
+        <!-- Category Form -->
+
+        <section class="category-editor" id="editorSection" hidden>
+
+            <div class="editor-heading">
+                <h2 id="editorTitle">Add New Category</h2>
+
+                <button type="button" id="closeEditorBtn"
+                    class="close-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <form id="categoryForm">
+
+                <input type="hidden" id="categoryId">
+
+                <div class="form-group">
+                    <label for="categoryName">Category Name</label>
+
+                    <input
+                        type="text"
+                        id="categoryName"
+                        placeholder="Enter category name"
+                        required
+                        maxlength="100">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description</label>
+
+                    <textarea
+                        id="description"
+                        placeholder="Enter category description"
+                        rows="4"></textarea>
+                </div>
+
+                <p id="formMessage" class="form-message"></p>
+
+                <div class="form-actions">
+
+                    <button type="submit" id="saveCategoryBtn"
+                        class="primary-btn">
+                        <i class="fas fa-save"></i>
+                        Save Category
+                    </button>
+
+                    <button type="button" id="cancelBtn"
+                        class="cancel-btn">
+                        Cancel
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- Category List -->
+
+        <section class="category-list-section">
+
+            <div class="list-heading">
+                <div>
+                    <h2>All Categories</h2>
+                    <p>Manage your available blog categories.</p>
+                </div>
+
+                <button id="refreshCategoriesBtn"
+                    class="refresh-btn">
+                    <i class="fas fa-sync-alt"></i>
+                    Refresh
+                </button>
+            </div>
+
+            <div id="categoryList" class="category-list">
+
+                <p class="loading-message">
+                    Loading categories...
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/manage-categories.js"></script>
+
+</body>
+</html>

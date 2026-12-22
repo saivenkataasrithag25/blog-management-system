@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Manage Blogs | Blogify</title>
+
+    <link rel="stylesheet" href="css/manage-blogs.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="manage-header">
+        <a href="admin.html" class="logo">
+            <i class="fas fa-feather-pointed"></i>
+            Blogify<span>.</span>
+        </a>
+
+        <a href="admin.html" class="back-dashboard">
+            <i class="fas fa-arrow-left"></i>
+            Back to Dashboard
+        </a>
+    </header>
+
+    <main class="manage-container">
+
+        <section class="page-heading">
+            <div>
+                <h1>Manage Your Blogs</h1>
+                <p>Create, edit, publish and manage your blog articles.</p>
+            </div>
+
+            <button id="newBlogBtn" class="primary-btn">
+                <i class="fas fa-plus"></i>
+                Create New Blog
+            </button>
+        </section>
+
+        <section class="editor-card" id="editorSection" hidden>
+
+            <div class="editor-heading">
+                <div>
+                    <h2 id="editorTitle">Create New Blog</h2>
+                    <p>Write and publish your next article.</p>
+                </div>
+
+                <button type="button" id="closeEditorBtn" class="close-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <form id="blogForm" enctype="multipart/form-data">
+
+                <input type="hidden" id="blogId">
+
+                <div class="form-group">
+                    <label for="title">Blog Title</label>
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="Enter your blog title"
+                        maxlength="255"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" required>
+                        <option value="">Select a category</option>
+                    </select>
+                </div>
+
+                <!-- Featured Image Upload -->
+                <div class="form-group">
+                    <label for="featuredImage">
+                        <i class="fas fa-image"></i>
+                        Featured Image
+                    </label>
+
+                    <input
+                        type="file"
+                        id="featuredImage"
+                        accept="image/jpeg,image/png,image/webp"
+                    >
+
+                    <small>
+                        Allowed formats: JPG, PNG and WEBP. Maximum size: 5 MB.
+                    </small>
+
+                    <div id="imagePreviewContainer" class="image-preview-container" hidden>
+                        <img
+                            id="imagePreview"
+                            src=""
+                            alt="Featured image preview"
+                        >
+
+                        <button
+                            type="button"
+                            id="removeImageBtn"
+                            class="remove-image-btn"
+                        >
+                            <i class="fas fa-trash"></i>
+                            Remove Image
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="content">Blog Content</label>
+                    <textarea
+                        id="content"
+                        rows="12"
+                        placeholder="Write your blog article here..."
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="status">Publication Status</label>
+                    <select id="status" required>
+                        <option value="draft">Save as Draft</option>
+                        <option value="published">Publish Now</option>
+                    </select>
+                </div>
+
+                <p id="formMessage" class="form-message"></p>
+
+                <div class="form-actions">
+                    <button type="submit" id="saveBlogBtn" class="primary-btn">
+                        <i class="fas fa-save"></i>
+                        Save Blog
+                    </button>
+
+                    <button type="button" id="cancelBtn" class="cancel-btn">
+                        Cancel
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <section class="blog-list-section">
+
+            <div class="list-heading">
+                <div>
+                    <h2>Your Blog Posts</h2>
+                    <p>View and manage all your articles.</p>
+                </div>
+
+                <button id="refreshBlogsBtn" class="refresh-btn">
+                    <i class="fas fa-rotate"></i>
+                    Refresh
+                </button>
+            </div>
+
+            <div class="blog-list" id="blogList">
+                <p class="loading-message">Loading your blogs...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/manage-blogs.js"></script>
+
+</body>
+</html>

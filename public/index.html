@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blogify | Stories That Inspire</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                Blog<span>ify.</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="#home" class="active">Home</a>
+                <a href="#featured">Featured</a>
+                <a href="#latest">Latest Blogs</a>
+                <a href="#categories">Categories</a>
+
+            </nav>
+
+            <div class="nav-actions" id="navActions">
+
+                <a href="login.html" class="login-btn" id="navLoginBtn">
+                    Login
+                </a>
+
+                <a href="register.html" class="signup-btn" id="navRegisterBtn">
+                    Get Started
+                </a>
+
+                <span id="navUserName" class="nav-username" hidden></span>
+
+                <a href="profile.html" id="navProfileBtn" class="login-btn" hidden>
+                    <i class="fas fa-user"></i> Profile
+                </a>
+
+                <a href="#" id="logoutBtn" class="login-btn" hidden>
+                    Logout
+                </a>
+
+                <button class="menu-btn" id="menuBtn"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="container hero-container">
+
+            <div class="hero-content">
+
+                <span class="hero-label">
+                    <i class="fas fa-sparkles"></i>
+                    YOUR DAILY DOSE OF INSPIRATION
+                </span>
+
+                <h1>
+                    Ideas that inspire.
+                    <span>Stories that matter.</span>
+                </h1>
+
+                <p>
+                    Discover fresh perspectives, explore new ideas,
+                    and learn something valuable every day.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#latest" class="primary-btn">
+                        Explore Articles
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#featured" class="secondary-btn">
+                        Discover More
+                    </a>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div>
+                        <h3>500+</h3>
+                        <p>Articles</p>
+                    </div>
+
+                    <div>
+                        <h3>50+</h3>
+                        <p>Writers</p>
+                    </div>
+
+                    <div>
+                        <h3>10K+</h3>
+                        <p>Readers</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1000"
+                    alt="Creative workspace with laptop and notebook">
+
+                <div class="image-card">
+
+                    <span>EDITOR'S PICK</span>
+
+                    <h3>
+                        The Art of Building Better Habits
+                    </h3>
+
+                    <p>5 min read</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+    <section class="categories-section" id="categories">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">EXPLORE TOPICS</span>
+                    <h2>Browse Categories</h2>
+                </div>
+
+            </div>
+
+            <div class="category-list">
+
+                <a href="#latest" class="category-item">
+                    <i class="fas fa-laptop-code"></i>
+                    Technology
+                </a>
+
+                <a href="#latest" class="category-item">
+                    <i class="fas fa-code"></i>
+                    Programming
+                </a>
+
+                <a href="#latest" class="category-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    Education
+                </a>
+
+                <a href="#latest" class="category-item">
+                    <i class="fas fa-heart"></i>
+                    Lifestyle
+                </a>
+
+                <a href="#latest" class="category-item">
+                    <i class="fas fa-briefcase"></i>
+                    Career
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Blogs -->
+    <section class="featured-section" id="featured">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">HANDPICKED FOR YOU</span>
+                    <h2>Featured Stories</h2>
+                </div>
+
+                <a href="#latest" class="view-all">
+                    View all articles
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <div class="featured-grid">
+
+                <article class="featured-card large-card">
+
+                    <div class="featured-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1000"
+                            alt="Technology and laptop">
+                    </div>
+
+                    <div class="featured-info">
+
+                        <span class="blog-category">TECHNOLOGY</span>
+
+                        <h3>
+                            How Technology Is Transforming
+                            The Way We Live
+                        </h3>
+
+                        <p>
+                            Explore how modern innovations are
+                            changing our everyday experiences.
+                        </p>
+
+                        <span class="read-time">8 min read</span>
+
+                    </div>
+
+                </article>
+
+
+                <article class="featured-card">
+
+                    <div class="featured-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800"
+                            alt="People collaborating">
+                    </div>
+
+                    <div class="featured-info">
+
+                        <span class="blog-category">CAREER</span>
+
+                        <h3>
+                            Essential Skills Every Developer
+                            Should Learn
+                        </h3>
+
+                        <p>
+                            Build a strong foundation for your
+                            development career.
+                        </p>
+
+                        <span class="read-time">6 min read</span>
+
+                    </div>
+
+                </article>
+
+
+                <article class="featured-card">
+
+                    <div class="featured-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"
+                            alt="Programming workspace">
+                    </div>
+
+                    <div class="featured-info">
+
+                        <span class="blog-category">PROGRAMMING</span>
+
+                        <h3>
+                            A Beginner's Guide to
+                            Full Stack Development
+                        </h3>
+
+                        <p>
+                            Understand the technologies behind
+                            modern web applications.
+                        </p>
+
+                        <span class="read-time">10 min read</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Latest Blogs -->
+    <section class="latest-section" id="latest">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">FRESHLY PUBLISHED</span>
+                    <h2>Latest Articles</h2>
+                </div>
+
+                <a href="#latest" class="view-all">
+                    Explore more
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+            <!-- Search -->
+            <div class="search-box">
+
+                <i class="fas fa-search"></i>
+
+                <input
+                    type="text"
+                    id="blogSearch"
+                    placeholder="Search articles, topics, or ideas...">
+
+            </div>
+
+            <!-- Filters -->
+            <div class="blog-filters">
+
+                <div class="filter-group">
+
+                    <label for="categoryFilter">Category</label>
+
+                    <select id="categoryFilter">
+                        <option value="">All Categories</option>
+                    </select>
+
+                </div>
+
+                <div class="filter-group">
+
+                    <label for="sortFilter">Sort By</label>
+
+                    <select id="sortFilter">
+                        <option value="latest">Latest First</option>
+                        <option value="oldest">Oldest First</option>
+                        <option value="popular">Most Popular</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <!-- Blog Results -->
+            <div class="latest-grid" id="latestBlogs">
+
+                <!-- Blogs will be loaded dynamically -->
+
+            </div>
+
+            <!-- No Results Message -->
+            <p id="noBlogsMessage" hidden>
+                No articles found. Try another search or filter.
+            </p>
+
+            <!-- Pagination -->
+            <div class="pagination-container" id="pagination">
+
+                <!-- Pagination buttons will be generated dynamically -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+
+        <div class="container newsletter-container">
+
+            <div>
+                <span class="section-label">STAY INSPIRED</span>
+
+                <h2>
+                    Great stories, delivered to your inbox.
+                </h2>
+
+                <p>
+                    Stay updated with fresh ideas and interesting articles.
+                </p>
+            </div>
+
+            <form class="newsletter-form" id="newsletterForm">
+
+                <input
+                    type="email"
+                    placeholder="Enter your email address"
+                    required>
+
+                <button type="submit">
+                    Subscribe
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+                    Blog<span>ify.</span>
+                </a>
+
+                <p>
+                    A place where ideas become stories
+                    and stories inspire people.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <a href="#home">Home</a>
+                <a href="#featured">Featured</a>
+                <a href="#latest">Latest Blogs</a>
+                <a href="#categories">Categories</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Account</h3>
+
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+                <a href="#">Write a Blog</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Contact</h3>
+
+                <a href="mailto:hello@blogify.com">
+                    hello@blogify.com
+                </a>
+
+                <a href="#home">About Blogify</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Blogify. All rights reserved.</p>
+            <p>Made with <i class="fas fa-heart"></i> for readers.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

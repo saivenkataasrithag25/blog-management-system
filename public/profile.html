@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | Blogify</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+                Blog<span>ify.</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="index.html#categories">Categories</a>
+                <a href="manage-blogs.html">My Blogs</a>
+                <a href="profile.html" class="active">My Profile</a>
+            </nav>
+
+            <div class="nav-actions">
+                <span id="navUserName"></span>
+
+                <a href="#" id="logoutBtn" class="login-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    Logout
+                </a>
+            </div>
+
+            <button class="menu-btn" id="menuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- Profile Section -->
+    <main class="profile-page">
+
+        <section class="profile-header">
+            <div>
+                <p class="section-label">ACCOUNT SETTINGS</p>
+                <h1>My Profile</h1>
+                <p>Manage your personal information and profile details.</p>
+            </div>
+        </section>
+
+
+        <!-- Profile Card -->
+        <section class="profile-container">
+
+            <div class="profile-card">
+
+                <div class="profile-image-section">
+
+                    <div class="profile-image-wrapper">
+                        <img
+                            src="images/default-avatar.svg"
+                            alt="Profile Picture"
+                            id="profileImage"
+                        >
+
+                        <label for="profileImageInput"
+                            class="camera-button">
+                            <i class="fas fa-camera"></i>
+                        </label>
+                    </div>
+
+                    <input
+                        type="file"
+                        id="profileImageInput"
+                        accept="image/png, image/jpeg, image/webp"
+                        hidden
+                    >
+
+                    <h2 id="displayUsername">Loading...</h2>
+                    <p id="displayEmail">Loading...</p>
+
+                    <span class="role-badge" id="displayRole">
+                        Member
+                    </span>
+
+                </div>
+
+
+                <!-- Profile Information -->
+                <div class="profile-details">
+
+                    <div class="profile-section-title">
+                        <h2>Personal Information</h2>
+                        <p>Update your account information below.</p>
+                    </div>
+
+                    <form id="profileForm">
+
+                        <div class="form-group">
+                            <label for="username">Username</label>
+
+                            <input
+                                type="text"
+                                id="username"
+                                name="username"
+                                placeholder="Enter your username"
+                                required
+                                minlength="3"
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                readonly
+                            >
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="bio">About Me</label>
+
+                            <textarea
+                                id="bio"
+                                name="bio"
+                                rows="5"
+                                maxlength="500"
+                                placeholder="Write something about yourself..."
+                            ></textarea>
+
+                            <small>
+                                Maximum 500 characters.
+                            </small>
+                        </div>
+
+
+                        <div class="profile-actions">
+
+                            <button type="submit" id="saveProfileBtn">
+                                <i class="fas fa-save"></i>
+                                Save Changes
+                            </button>
+
+                            <button type="reset" class="reset-btn">
+                                Cancel
+                            </button>
+
+                        </div>
+
+                        <p id="profileMessage"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+
+            <!-- Account Information -->
+            <div class="account-info-card">
+
+                <h2>Account Information</h2>
+
+                <div class="info-item">
+                    <span>Account ID</span>
+                    <strong id="accountId">--</strong>
+                </div>
+
+                <div class="info-item">
+                    <span>Account Role</span>
+                    <strong id="accountRole">--</strong>
+                </div>
+
+                <div class="info-item">
+                    <span>Member Since</span>
+                    <strong id="createdAt">--</strong>
+                </div>
+
+            </div>
+
+
+            <!-- My Published Blogs -->
+            <div class="my-published-blogs">
+
+                <div class="published-header">
+                    <h2>My Published Blogs</h2>
+
+                    <a href="manage-blogs.html">
+                        Manage Blogs
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div id="publishedBlogs" class="published-blogs-grid">
+
+                    <p>Loading your published blogs...</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Blogify. All rights reserved.</p>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/profile.js"></script>
+
+</body>
+</html>
